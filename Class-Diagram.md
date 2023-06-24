@@ -1,5 +1,7 @@
 Increment class diagram for Sprint 2
 
+[Class Diagram](https://anantshukla.atlassian.net/l/cp/Ju1ESbX5)
+
 ![attachments\Travel-Sprint2Booking-System.drawio (1).drawio (1).png](attachments\Travel-Sprint2Booking-System.drawio (1).drawio (1).png)  
 **User and TravelPackage:** This relationship is represented as an **association**. A user can browse, select, and interact with multiple travel packages, and a travel package can be associated with multiple users. It is a typical association where both classes can exist and function independently.
 
