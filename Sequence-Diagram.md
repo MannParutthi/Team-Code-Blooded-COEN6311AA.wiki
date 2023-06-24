@@ -1,3 +1,4 @@
+[Sequence Diagram](https://anantshukla.atlassian.net/l/cp/Kc0L1G4L)
 This Sequence Diagram shows the functionality of creating a custom package by the customer. It involves total 2 modules, those are User Management and Travel-package Management. 
 
 16falselistfalseCreate Custom Travel Package
