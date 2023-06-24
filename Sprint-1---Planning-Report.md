@@ -1,1 +1,0 @@
-[Sprint 1 Planning Report](https://anantshukla.atlassian.net/l/cp/0EaArozS)
