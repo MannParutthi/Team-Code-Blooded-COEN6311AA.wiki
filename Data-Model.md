@@ -1,3 +1,4 @@
+[Data Model](https://anantshukla.atlassian.net/l/cp/4f7fjdEP)
 ![attachments\DataModelDiagram.drawio.png](attachments\DataModelDiagram.drawio.png)  
 The data model for a travel booking system typically includes the following entities and their relationships:
 
